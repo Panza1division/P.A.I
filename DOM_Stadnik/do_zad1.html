@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zadanie</title>
+</head>
+<body>
+    <h1 id="tytuł":Stary tytuł></h1>
+    <p id="a"></p>
+    <p>pierwsza</p>
+    <p>druga</p>
+    <p>trzecia</p>
+    <script>
+        //Zmienia wartość teskstu za pomocą InnerText(Może tam być innerHTML lub innerContent)
+        const p = document.getElementById("tytuł");
+        p.innerText= "Nowy tytuł"
+        //Zmienia wartośći tesktu, gdzie lement jest pogrubiony
+        const h = document.getElementById("a");
+        h.innerHTML="Witaj w świecie <b>DOM!</b>"
+
+    </script>
+</body>
+</html>
