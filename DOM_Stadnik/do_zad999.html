@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="kratka" style="width: 220px; padding: 20px; border: 1px solid black;">
+        Przykładowy tekst
+    </div>
+
+    <script>
+        let tab = ["lightgreen", "lightblue", "lightyellow","lavender","lightcoral"];
+        let x =tab[Math.floor(Math.random()*(tab.length))];
+        let kratka = document.getElementById("kratka");
+        kratka.style.backgroundColor = x;
+        kratka.style.fontSize = "22px"
+    </script>
+</body>
+</html>

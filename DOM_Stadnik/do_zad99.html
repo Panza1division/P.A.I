@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zadanie liczenie znaków</title>
+</head>
+<body>
+    <textarea id="notatka" rows="4" cols="30"></textarea>
+    <p id="licznik">Liczba znaków: </p>
+    <script>
+        const notatka = document.getElementById("notatka");
+        //p.innerText="Hej! ";
+        notatka.value = "Hej! ";
+        const licznik = document.getElementById("licznik");
+
+        const dlug = notatka.value.length;
+
+        licznik.textContent = "liczba znaków: " + dlug;
+
+    </script>
+    
+</body>
+</html>
+
+
+zdarzenie w JAVASCRIPT
+na mysz głównie, z klawiatórą też ale nie potrzeba dokładnie
