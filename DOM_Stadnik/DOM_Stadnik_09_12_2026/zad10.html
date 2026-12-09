@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            padding: 15px;
+            border: 1px solid #333;
+        }
+        .wazne {
+            background-color: #ffe5e5;
+            color: #900;
+            font-weight: bold;
+        }
+        .ukryte {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="powiadomienie" class="box">Wiadomość systemowa</div>
+
+    <script>
+        const element = document.getElementById("powiadomienie");
+        if(element.classList.contains("wazne")){
+            document.write("Istnieje");
+        }else{
+            document.write("Nie istnieje");
+        }
+        document.write("<br>")
+        element.classList.add("wazne");
+        /*if(element.classList.contains("wazne")){
+            document.write("Istnieje")
+        }*/
+        document.write("<br>")
+        document.write((element.classList.contains("wazne"))?'Istnieje':'Nie istnieje')
+
+        element.classList.remove("box");
+        document.write("<br>")
+        document.write(element.classList);
+        element.classList.toggle("box");
+    </script>
+</body>
+</html>
+
+    

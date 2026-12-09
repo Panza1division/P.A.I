@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul id="menu">
+        <li>Start</li>
+        <li id="aktywny">Oferta</li>
+        <li>Kontakt</li>
+    </ul>
+    <script>
+        const thechild = document.getElementById("aktywny");
+        const theparent = document.getElementById("menu");
+        document.write(thechild.parentElement.tagName+"<br>");
+
+        document.write(theparent.children.length+"<br>");
+
+        document.write(theparent.firstElementChild.textContent+" "+theparent.lastElementChild.textContent+"<br>");
+        
+        document.write(thechild.nextElementSibling.textContent+" "+thechild.previousElementSibling.textContent);
+    </script>
+</body>
+</html>

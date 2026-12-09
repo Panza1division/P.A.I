@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="wierszyk">
+    <p>Ala ma kota</p>
+    <p>kota czarnego</p>
+    <p>Kot kocha Alę</p>
+    <p>A Ala jego</p>
+    </div>
+    <script>
+        const akapity = document.getElementsByTagName("p");
+        const wierszyk = document.getElementById("wierszyk");
+        alert("Ilość akapitów wynosi: " + akapity.length);
+
+        for(let i=0;i<akapity.length;i++){
+            if(i%2==1){
+                alert(akapity[i].textContent);
+            }else{
+                akapity[i].style.color = "red";
+            }
+        }
+        let wiersz = prompt("Dodaj ostani akapit wierszyka: ");
+        let nowy = document.createElement("p");
+        nowy.textContent=wiersz;
+        wierszyk.appendChild(nowy);
+    </script>
+</body>
+</html>
+
