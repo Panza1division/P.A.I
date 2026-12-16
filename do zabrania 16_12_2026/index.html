@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Znajdź skarb</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        section {
+            display: inline-block;
+            text-align: center;
+            line-height: 90px;
+            margin: 5px;
+            width: 90px;
+            height: 90px;
+            font-size: 18px;
+            border-radius: 5px;
+            border: 2px solid black;
+            background-color: white;
+            cursor: pointer;
+        }
+
+        button {
+            display: block;
+            margin: 15px auto;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Znajdź skarb</h1>
+
+    <section id="0"></section>
+    <section id="1"></section>
+    <section id="2"></section>
+
+    <button id="reset">Jeszcze raz</button>
+
+    <script>
+        let skarb;
+
+        function ustawSkarb() {
+            skarb = Math.floor(Math.random() * 3);
+        }
+
+        function wyczyscPlansze() {
+            document.getElementById("0").innerHTML = "";
+            document.getElementById("1").innerHTML = "";
+            document.getElementById("2").innerHTML = "";
+            ustawSkarb();
+        }
+
+        document.getElementById("0").addEventListener("click", function () {
+            if (skarb === 0) {
+                document.getElementById("0").innerHTML = "Zgadłeś!";
+            }
+        });
+
+        document.getElementById("1").addEventListener("click", function () {
+            if (skarb === 1) {
+                document.getElementById("1").innerHTML = "Zgadłeś!";
+            }
+        });
+
+        document.getElementById("2").addEventListener("click", function () {
+            if (skarb === 2) {
+                document.getElementById("2").innerHTML = "Zgadłeś!";
+            }
+        });
+
+        document.querySelector("button").addEventListener("click", function () {
+            document.getElementById("0").innerHTML = "";
+            document.getElementById("1").innerHTML = "";
+            document.getElementById("2").innerHTML = "";
+            ustawSkarb();
+        });
+
+        ustawSkarb();
+    </script>
+</body>
+</html>

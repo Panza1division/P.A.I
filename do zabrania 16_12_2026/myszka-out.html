@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Przesuwanie myszy</title>
+</head>
+<body>
+    <h2 id="tekst">Przesuń myszkę poza tekst!</h2>
+
+    <script>
+        const tekst = document.getElementById("tekst");
+
+        tekst.addEventListener("mouseout", function () {
+            tekst.style.color = "blue";
+        });
+    </script>
+</body>
+</html>
